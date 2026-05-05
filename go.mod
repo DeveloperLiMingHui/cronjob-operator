@@ -1,6 +1,6 @@
 module tutorial.kubebuilder.io/project
 
-go 1.25.3
+go 1.25.7
 
 require (
 	github.com/onsi/ginkgo/v2 v2.27.2
@@ -9,7 +9,7 @@ require (
 	k8s.io/api v0.35.0
 	k8s.io/apimachinery v0.35.0
 	k8s.io/client-go v0.35.0
-	sigs.k8s.io/controller-runtime v0.23.1
+	sigs.k8s.io/controller-runtime v0.23.3
 )
 
 require (
